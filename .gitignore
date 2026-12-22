@@ -1,0 +1,16 @@
+local.properties
+*.jks
+*.keystore
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+.DS_Store
+*.log
+/FocusForge-source.zip
