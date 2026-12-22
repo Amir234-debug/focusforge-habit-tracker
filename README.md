@@ -2,11 +2,11 @@
 
 **A habit tracker and Pomodoro timer for Android.** Check off a morning routine, link a focus block to a habit, then see how the last four weeks went.
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/download/v1.0.0/FocusForge-v1.0.0.apk)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/download/v1.0.0/FocusForge-v1.0.0-production.apk)
 
-Android 8.0+ · Signed release build · [Release notes and SHA-256 checksum](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/tag/v1.0.0)
+Android 8.0+ · Production-signed build above · [Debug APK for testing](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/download/v1.0.0/FocusForge-v1.0.0.apk) · [Release notes and checksums](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/tag/v1.0.0)
 
-**Already installed the earlier debug APK?** The signing key has changed. Android requires you to uninstall the debug build before installing this release. Uninstalling deletes local habits, sessions and settings. Save any history you want to keep first.
+**Already using FocusForge?** Choose the same signing type as your installed app. Switching between debug and production requires uninstalling the previous build, which deletes local habits, sessions and settings.
 
 Open the downloaded APK on your Android device and tap **Install**. If prompted, allow installation from the browser or file manager you used.
 
