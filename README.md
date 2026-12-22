@@ -2,6 +2,12 @@
 
 **A habit tracker and Pomodoro timer for Android.** Check off a morning routine, link a focus block to a habit, then see how the last four weeks went.
 
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/download/v1.0.0/FocusForge-v1.0.0.apk)
+
+Android 8.0+ · Debug-signed build · [Release notes and SHA-256 checksum](https://github.com/Amir234-debug/focusforge-habit-tracker/releases/tag/v1.0.0)
+
+Open the downloaded APK on your Android device and tap **Install**. If prompted, allow installation from the browser or file manager you used.
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7C3AED)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack-Compose-6366F1)
 ![Material 3](https://img.shields.io/badge/Material-3-10B981)
