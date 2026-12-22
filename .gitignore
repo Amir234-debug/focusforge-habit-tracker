@@ -1,6 +1,13 @@
 local.properties
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.dpapi
+*.key
+key.properties
+keystore.properties
+signing.properties
 .gradle/
 build/
 .idea/
